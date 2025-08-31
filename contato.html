@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contato.css">
+    <title>Contato</title>
+</head>
+<body>
+    <h2>Deixe Seu Contato</h2>
+    <form action="" method="">
+        <table>
+            <tr>
+                <th><label for="nome">Nome:</label></th>
+                <td><input type="text" name="nome"></td>
+            </tr>
+            <tr>
+                <th><label for="email">Email:</label></th>
+                <td><input type="text" name="email"></td>
+            </tr>
+            <tr>
+                <th><label for="obs">Observação:</label></th>
+                <td><textarea name="obs" rows="10" cols="60">Deseja escrever algo?</textarea></td>
+            </tr>
+        </table>
+    </form>
+    <button id = "botao1" onclick = "mostrarmensagem()">Enviar</button>
+    <script>
+        function mostrarmensagem() {
+            alert("Enviado");
+        }
+    </script>
+    <br>
+    <br>
+    <a href="index.html">Página Inicial</a>
+    <a href="sobre mim.html">Sobre mim</a>
+    <a href="form.html">Formação Educacional</a>
+    <a href="trabalho.html">Portfólio</a>
+</body>
+</html>
